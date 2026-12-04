@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>MASTER DIGITAL SOLUTION & IT – Job Manager</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+    <aside id="side">
+        <div class="brand"><img src="assets/images/logo.png" alt="MASTER DIGITAL SOLUTION & IT logo"><span>MASTER
+                DIGITAL SOLUTION & IT</span></div>
+        <nav id="nav"><a href="#dashboard">▦ Dashboard</a><a href="#customers">☺ Customers</a><a href="#repairs">⚙
+                Jobs</a><a href="#reports">▤ Reports</a><a href="#settings">⚙ Settings & Backup</a><a
+                href="tracking.html" target="_blank" rel="noopener">⌕ Repair Tracking</a></nav>
+        <div class="sidefoot">
+            <div class="contact">WhatsApp 08062385174<br>Instagram @master_ib_<br>Facebook master.ib.589</div><button
+                class="ghost" id="theme">◐ Theme</button><button class="ghost" id="clear">Delete sample data</button>
+        </div>
+    </aside>
+    <main>
+        <header><button class="ghost" id="menu">☰</button>
+            <h1 id="title"></h1>
+            <div class="grow"></div><button class="btn" onclick="Repairs.openNew()">+ New job</button>
+        </header>
+        <section id="view"></section>
+    </main>
+    <div id="toast"></div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/customers.js"></script>
+    <script src="js/repairs.js"></script>
+    <script src="js/documents.js"></script>
+    <script src="js/reports.js"></script>
+    <script src="js/settings.js"></script>
+    <script>App.init()</script>
+</body>
+
+</html>
